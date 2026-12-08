@@ -70,7 +70,7 @@ CHAPTER_TITLES = [
     "Community Contributions and Ecosystem",
     "Roadmap and What's Coming Next",
     "Q&A with the Engineering Team",
-}
+]
 
 CHAPTER_DESCRIPTIONS = [
     "Opening remarks, agenda overview, and context setting for the talk",
