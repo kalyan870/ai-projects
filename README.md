@@ -1,5 +1,7 @@
 # AI Projects Collection
 
+[![GitHub repository](https://img.shields.io/badge/GitHub-kalyan870%2Fai-projects-181717?style=flat-square&logo=github)](https://github.com/kalyan870/ai-projects) [![Primary language](https://img.shields.io/badge/Primary%20language-Python-2563eb?style=flat-square)](https://github.com/kalyan870/ai-projects) [![Hosted preview](https://img.shields.io/badge/Hosted%20preview-Open-2ea44f?style=flat-square)](https://browser-agent-khaki.vercel.app/)
+
 A collection of AI project folders, architecture diagrams, demo recordings, and hosted previews.
 
 > **Repository note:** This repository groups separate project folders, diagrams, and demo recordings. Each hosted link is an independent deployment and may not reflect the current state of the corresponding folder. Check the project's source and configuration before reproducing its demo.
