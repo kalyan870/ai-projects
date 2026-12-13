@@ -1,10 +1,12 @@
 # AI Projects Collection
 
-A curated collection of advanced AI engineering projects focused on autonomous agents, multimodal AI, code intelligence, alignment evaluation, and local AI systems.
+A collection of AI project folders, architecture diagrams, demo recordings, and hosted previews.
+
+> **Repository note:** This repository groups separate project folders, diagrams, and demo recordings. Each hosted link is an independent deployment and may not reflect the current state of the corresponding folder. Check the project's source and configuration before reproducing its demo.
 
 ---
 
-# 🚀 Projects Included
+## 🚀 Projects Included
 
 | Project | Description |
 |---|---|
@@ -16,7 +18,7 @@ A curated collection of advanced AI engineering projects focused on autonomous a
 
 ---
 
-# 🌐 Live Demo Videos
+## 🌐 Live Demo Videos
 
 | Project | Demo |
 |---|---|
@@ -27,32 +29,32 @@ A curated collection of advanced AI engineering projects focused on autonomous a
 | Voice Assistant | [Watch Demo](./voice_assistant_demo.mp4) |
 
 ---
-# 1️⃣ Browser Agent
+## 1️⃣ Browser Agent
 
 An AI-powered autonomous browser agent capable of navigating websites, extracting information, filling forms, performing automation tasks, and executing multi-step workflows.
 
 ---
 
-## 🖼️ Architecture Preview
+### 🖼️ Architecture Preview
 
 ![Browser Agent Architecture](./browser-agent-system-flow.png.png)
 
 ---
 
-## 🎥 Demo Preview
+### 🎥 Demo Preview
 
 [▶ Watch Browser Agent Demo](./browser_agent_demo.mp4)
 
 ---
 
-## 🚀 Live Demo
+### 🚀 Live Demo
 
 🌐 Live App:
 https://browser-agent-khaki.vercel.app/
 
 ---
 
-## ✨ Features
+### ✨ Features
 
 * Autonomous web browsing
 * Multi-step task execution
@@ -69,7 +71,7 @@ https://browser-agent-khaki.vercel.app/
 
 ---
 
-## 🛠️ Tech Stack
+### 🛠️ Tech Stack
 
 ### Frontend
 
@@ -101,7 +103,7 @@ https://browser-agent-khaki.vercel.app/
 
 ---
 
-## 📂 Core Capabilities
+### 📂 Core Capabilities
 
 * Web navigation automation
 * Intelligent form filling
@@ -114,7 +116,7 @@ https://browser-agent-khaki.vercel.app/
 
 ---
 
-## 📸 System Flow
+### 📸 System Flow
 
 The architecture includes:
 
@@ -129,7 +131,7 @@ The architecture includes:
 
 ---
 
-## ⚡ Use Cases
+### ⚡ Use Cases
 
 * Flight & hotel booking automation
 * Form filling bots
@@ -143,32 +145,32 @@ The architecture includes:
 ---
 
 
-# 2️⃣ Codebase Analyst
+## 2️⃣ Codebase Analyst
 
 AI-powered repository analysis platform that understands large-scale codebases, explains software architecture, analyzes dependencies, performs semantic search, and answers engineering questions using LLM-powered reasoning.
 
 ---
 
-## 🖼️ Architecture Preview
+### 🖼️ Architecture Preview
 
 ![Codebase Analyst Architecture](./codebase-analyst-system-flow.png.png)
 
 ---
 
-## 🎥 Demo Preview
+### 🎥 Demo Preview
 
 [▶ Watch Codebase Analyst Demo](./codebase_analyst_demo.mp4)
 
 ---
 
-## 🚀 Live Demo
+### 🚀 Live Demo
 
 🌐 Live App:
 https://codebase-analyst.vercel.app/
 
 ---
 
-## ✨ Features
+### ✨ Features
 
 * Repository understanding
 * AI-powered code explanations
@@ -187,7 +189,7 @@ https://codebase-analyst.vercel.app/
 
 ---
 
-## 🛠️ Tech Stack
+### 🛠️ Tech Stack
 
 ### Frontend
 
@@ -228,7 +230,7 @@ https://codebase-analyst.vercel.app/
 
 ---
 
-## 📂 Core Capabilities
+### 📂 Core Capabilities
 
 * Codebase indexing
 * Repository parsing
@@ -241,7 +243,7 @@ https://codebase-analyst.vercel.app/
 
 ---
 
-## 📸 System Flow
+### 📸 System Flow
 
 The architecture includes:
 
@@ -256,7 +258,7 @@ The architecture includes:
 
 ---
 
-## ⚡ Use Cases
+### ⚡ Use Cases
 
 * Understand unfamiliar repositories
 * Analyze enterprise codebases
@@ -270,32 +272,32 @@ The architecture includes:
 ---
 
 
-# 3️⃣ Multimodal Video QA & Summarizer
+## 3️⃣ Multimodal Video QA & Summarizer
 
 Advanced AI-powered video understanding system that combines transcript intelligence, multimodal reasoning, semantic retrieval, and visual scene analysis to generate summaries, answer questions, and extract insights from videos.
 
 ---
 
-## 🖼️ Architecture Preview
+### 🖼️ Architecture Preview
 
 ![Video AI Architecture](./video-qa-system-flow.png.png)
 
 ---
 
-## 🎥 Demo Preview
+### 🎥 Demo Preview
 
 [▶ Watch Video QA Demo](./multivideo_demo_v2.mp4)
 
 ---
 
-## 🚀 Live Demo
+### 🚀 Live Demo
 
 🌐 Live App:
 https://multimodal-video-ai.vercel.app/
 
 ---
 
-## ✨ Features
+### ✨ Features
 
 * AI-powered video summarization
 * Semantic video search
@@ -314,7 +316,7 @@ https://multimodal-video-ai.vercel.app/
 
 ---
 
-## 🛠️ Tech Stack
+### 🛠️ Tech Stack
 
 ### Video Processing
 
@@ -354,7 +356,7 @@ https://multimodal-video-ai.vercel.app/
 
 ---
 
-## 📂 Core Capabilities
+### 📂 Core Capabilities
 
 * Video transcript understanding
 * Frame-level semantic indexing
@@ -367,7 +369,7 @@ https://multimodal-video-ai.vercel.app/
 
 ---
 
-## 📸 System Flow
+### 📸 System Flow
 
 The architecture includes:
 
@@ -383,7 +385,7 @@ The architecture includes:
 
 ---
 
-## ⚡ Use Cases
+### ⚡ Use Cases
 
 * AI video assistants
 * Lecture summarization
@@ -397,32 +399,32 @@ The architecture includes:
 ---
 
 
-# 4️⃣ Alignment Lab AI
+## 4️⃣ Alignment Lab AI
 
 AI-powered evaluation and alignment platform designed to analyze, benchmark, and improve Large Language Models using bias detection, safety evaluation, adversarial testing, and alignment scoring pipelines.
 
 ---
 
-## 🖼️ Architecture Preview
+### 🖼️ Architecture Preview
 
 ![Alignment Lab Architecture](./alignment-lab-system-flow.png.png)
 
 ---
 
-## 🎥 Demo Preview
+### 🎥 Demo Preview
 
 [▶ Watch Alignment Lab Demo](./alignment_lab_demo.mp4)
 
 ---
 
-## 🚀 Live Demo
+### 🚀 Live Demo
 
 🌐 Live App:
 https://alignment-lab-ai.vercel.app/
 
 ---
 
-## ✨ Features
+### ✨ Features
 
 * Multi-model evaluation
 * Bias & toxicity detection
@@ -441,7 +443,7 @@ https://alignment-lab-ai.vercel.app/
 
 ---
 
-## 🛠️ Tech Stack
+### 🛠️ Tech Stack
 
 ### Frontend
 
@@ -484,7 +486,7 @@ https://alignment-lab-ai.vercel.app/
 
 ---
 
-## 📂 Core Capabilities
+### 📂 Core Capabilities
 
 * LLM alignment evaluation
 * Bias detection pipelines
@@ -497,7 +499,7 @@ https://alignment-lab-ai.vercel.app/
 
 ---
 
-## 📸 System Flow
+### 📸 System Flow
 
 The architecture includes:
 
@@ -513,7 +515,7 @@ The architecture includes:
 
 ---
 
-## ⚡ Use Cases
+### ⚡ Use Cases
 
 * AI safety evaluation
 * LLM benchmarking platforms
@@ -527,32 +529,32 @@ The architecture includes:
 ---
 
 
-# 5️⃣ Local AI Voice Assistant
+## 5️⃣ Local AI Voice Assistant
 
 Offline-first AI voice assistant powered by local LLMs, speech recognition, memory systems, and real-time voice interaction pipelines designed for privacy-focused intelligent conversations.
 
 ---
 
-## 🖼️ Architecture Preview
+### 🖼️ Architecture Preview
 
 ![Voice Assistant Architecture](./voice-assistant-system-flow.png.png)
 
 ---
 
-## 🎥 Demo Preview
+### 🎥 Demo Preview
 
 [▶ Watch Voice Assistant Demo](./voice_assistant_demo.mp4)
 
 ---
 
-## 🚀 Live Demo
+### 🚀 Live Demo
 
 🌐 Live App:
 https://local-voice-assistant.vercel.app/
 
 ---
 
-## ✨ Features
+### ✨ Features
 
 * Offline AI voice assistant
 * Real-time voice interaction
@@ -571,7 +573,7 @@ https://local-voice-assistant.vercel.app/
 
 ---
 
-## 🛠️ Tech Stack
+### 🛠️ Tech Stack
 
 ### Frontend
 
@@ -613,7 +615,7 @@ https://local-voice-assistant.vercel.app/
 
 ---
 
-## 📂 Core Capabilities
+### 📂 Core Capabilities
 
 * Offline AI conversations
 * Voice-enabled interactions
@@ -626,7 +628,7 @@ https://local-voice-assistant.vercel.app/
 
 ---
 
-## 📸 System Flow
+### 📸 System Flow
 
 The architecture includes:
 
@@ -642,7 +644,7 @@ The architecture includes:
 
 ---
 
-## ⚡ Use Cases
+### ⚡ Use Cases
 
 * Personal AI assistants
 * Offline productivity copilots
@@ -655,7 +657,6 @@ The architecture includes:
 
 ---
 
-# 
 
 ```text
 ai-projects/
