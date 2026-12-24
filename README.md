@@ -8,6 +8,12 @@ A collection of AI project folders, architecture diagrams, demo recordings, and 
 
 ---
 
+## Live preview
+
+![Live screenshot of AI Projects Collection](docs/screenshots/live-preview.png)
+
+[Open the live app →](https://browser-agent-khaki.vercel.app/)
+
 ## 🚀 Projects Included
 
 | Project | Description |
