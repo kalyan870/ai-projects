@@ -300,8 +300,7 @@ Advanced AI-powered video understanding system that combines transcript intellig
 
 ### 🚀 Live Demo
 
-🌐 Live App:
-https://multimodal-video-ai.vercel.app/
+The hosted deployment currently returns **404**. Until it is redeployed, use the [project source](./video-ai/) or [recorded demo](./multivideo_demo_v2.mp4).
 
 ---
 
@@ -427,8 +426,7 @@ AI-powered evaluation and alignment platform designed to analyze, benchmark, and
 
 ### 🚀 Live Demo
 
-🌐 Live App:
-https://alignment-lab-ai.vercel.app/
+The hosted deployment currently returns **404**. Until it is redeployed, use the [project source](./alignment-lab/) or [recorded demo](./alignment_lab_demo.mp4).
 
 ---
 
@@ -557,8 +555,7 @@ Offline-first AI voice assistant powered by local LLMs, speech recognition, memo
 
 ### 🚀 Live Demo
 
-🌐 Live App:
-https://local-voice-assistant.vercel.app/
+The hosted deployment currently returns **404**. Until it is redeployed, use the [project source](./voice-assistant/) or [recorded demo](./voice_assistant_demo.mp4).
 
 ---
 
